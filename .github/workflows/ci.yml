@@ -24,7 +24,7 @@ jobs:
       # Installs the Node and pnpm versions that mise.toml pins.
       - uses: jdx/mise-action@bc30249b41c81d3b2b854c6d75811b645312ae9f # v5.9.1
         with:
-          version: 2026.12.23
+          version: 2027.1.0
 
       - run: pnpm install --frozen-lockfile
 
